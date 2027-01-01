@@ -38,15 +38,15 @@
     "release": "pnpm build && changeset publish"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@changesets/cli": "^3.0.3",
-    "@types/koa": "3.0.3",
-    "@types/node": "^26.6.6",
-    "fake-indexeddb": "6.2.6",
-    "koa": "3.2.1",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "@biomejs/biome": "^2.6.12",
+    "@changesets/cli": "^3.2.0",
+    "@types/koa": "3.0.6",
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "6.2.9",
+    "koa": "3.3.1",
+    "tsx": "^4.23.17",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }
